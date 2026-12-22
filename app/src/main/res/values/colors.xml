@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_deep">#070B18</color>
+    <color name="icon_bg">#070B18</color>
+    <color name="accent">#7C5CFF</color>
+    <color name="accent2">#38E1FF</color>
+    <color name="text_dim">#9AA7C7</color>
+    <color name="ok">#3DDC97</color>
+    <color name="warn">#FFB454</color>
+    <color name="danger">#FF5470</color>
+</resources>
